@@ -24,11 +24,12 @@ Kabinora is practice management software for dental, oral surgery and aesthetic 
 
 ## Try the demo
 
-1. Open the [latest release](https://github.com/kabinoraDentalClinic/Kabinora-white-label-dental-software/releases/latest) and download `Kabinora-Setup-1.0.1.exe`. You need Windows 10 or 11.
+1. Open the [latest release](https://github.com/kabinoraDentalClinic/Kabinora-white-label-dental-software/releases/latest) and download `Kabinora-Setup-1.1.0.exe`. You need Windows 10 or 11.
 2. The installer is not code-signed yet, so Windows may show "Windows protected your PC". Choose **More info**, then **Run anyway**. A SHA-256 file is provided so you can check the download.
 3. Use it for 30 days, with no account and no Internet connection.
 
-The demo is version 1.0.1. The version on sale is 1.1.0, which adds WhatsApp reminders: Kabinora opens WhatsApp with a ready message, and you press send yourself. Sending needs an Internet connection.
+The demo is version 1.1.0, the same version as the one on sale. It includes WhatsApp reminders: Kabinora opens WhatsApp with a ready message, and you press send yourself. Sending needs an Internet connection.
+
 ## What you get when you buy
 
 - The full source code (Node.js, Express, PostgreSQL) and the Windows installer build scripts.
